@@ -2,7 +2,6 @@
 
 An exploratory data analysis (EDA) project on the Indian Premier League 2022 season, covering match outcomes, player performances, toss trends, and venue statistics.
 
----
 
 ## 📁 Project Structure
 
